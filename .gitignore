@@ -1,0 +1,46 @@
+# Compiled executables and libraries
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+
+# Object files and build artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.idb
+*.pch
+
+# Build directories
+build/
+bin/
+obj/
+Debug/
+Release/
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+*.log
+
+# IDE and editor files
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln.docstates
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
